@@ -1,0 +1,15 @@
+# Core FastAPI and server
+fastapi
+uvicorn[standard]
+pydantic
+
+# Configuration and logging
+python-dotenv
+structlog
+
+# AI Models
+ollama
+
+# Testing (only if needed)
+pytest
+pytest-asyncio
